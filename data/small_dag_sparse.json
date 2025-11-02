@@ -1,0 +1,72 @@
+{
+  "description": "Small DAG, 8 vertices, sparse (density\u003d0.3)",
+  "numVertices": 8,
+  "numEdges": 11,
+  "vertices": [
+    "V0",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7"
+  ],
+  "edges": [
+    {
+      "from": "V0",
+      "to": "V4",
+      "weight": 10
+    },
+    {
+      "from": "V0",
+      "to": "V5",
+      "weight": 3
+    },
+    {
+      "from": "V0",
+      "to": "V7",
+      "weight": 7
+    },
+    {
+      "from": "V1",
+      "to": "V4",
+      "weight": 4
+    },
+    {
+      "from": "V1",
+      "to": "V7",
+      "weight": 1
+    },
+    {
+      "from": "V2",
+      "to": "V4",
+      "weight": 8
+    },
+    {
+      "from": "V2",
+      "to": "V5",
+      "weight": 4
+    },
+    {
+      "from": "V2",
+      "to": "V6",
+      "weight": 6
+    },
+    {
+      "from": "V3",
+      "to": "V6",
+      "weight": 4
+    },
+    {
+      "from": "V3",
+      "to": "V7",
+      "weight": 7
+    },
+    {
+      "from": "V5",
+      "to": "V7",
+      "weight": 5
+    }
+  ]
+}
