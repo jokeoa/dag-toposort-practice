@@ -1,0 +1,179 @@
+{
+  "description": "Medium graph, 15 vertices, 3 SCCs",
+  "numVertices": 15,
+  "numEdges": 31,
+  "vertices": [
+    "V0",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14"
+  ],
+  "edges": [
+    {
+      "from": "V0",
+      "to": "V1",
+      "weight": 3
+    },
+    {
+      "from": "V0",
+      "to": "V4",
+      "weight": 10
+    },
+    {
+      "from": "V1",
+      "to": "V2",
+      "weight": 8
+    },
+    {
+      "from": "V1",
+      "to": "V0",
+      "weight": 8
+    },
+    {
+      "from": "V1",
+      "to": "V2",
+      "weight": 2
+    },
+    {
+      "from": "V2",
+      "to": "V3",
+      "weight": 10
+    },
+    {
+      "from": "V3",
+      "to": "V4",
+      "weight": 3
+    },
+    {
+      "from": "V3",
+      "to": "V4",
+      "weight": 1
+    },
+    {
+      "from": "V4",
+      "to": "V0",
+      "weight": 8
+    },
+    {
+      "from": "V4",
+      "to": "V3",
+      "weight": 7
+    },
+    {
+      "from": "V4",
+      "to": "V6",
+      "weight": 9
+    },
+    {
+      "from": "V5",
+      "to": "V6",
+      "weight": 3
+    },
+    {
+      "from": "V6",
+      "to": "V7",
+      "weight": 9
+    },
+    {
+      "from": "V6",
+      "to": "V8",
+      "weight": 10
+    },
+    {
+      "from": "V6",
+      "to": "V9",
+      "weight": 8
+    },
+    {
+      "from": "V7",
+      "to": "V8",
+      "weight": 4
+    },
+    {
+      "from": "V7",
+      "to": "V5",
+      "weight": 1
+    },
+    {
+      "from": "V8",
+      "to": "V9",
+      "weight": 2
+    },
+    {
+      "from": "V8",
+      "to": "V6",
+      "weight": 5
+    },
+    {
+      "from": "V9",
+      "to": "V5",
+      "weight": 8
+    },
+    {
+      "from": "V10",
+      "to": "V11",
+      "weight": 6
+    },
+    {
+      "from": "V10",
+      "to": "V11",
+      "weight": 8
+    },
+    {
+      "from": "V10",
+      "to": "V13",
+      "weight": 3
+    },
+    {
+      "from": "V10",
+      "to": "V14",
+      "weight": 10
+    },
+    {
+      "from": "V11",
+      "to": "V12",
+      "weight": 9
+    },
+    {
+      "from": "V11",
+      "to": "V13",
+      "weight": 4
+    },
+    {
+      "from": "V11",
+      "to": "V14",
+      "weight": 4
+    },
+    {
+      "from": "V12",
+      "to": "V13",
+      "weight": 3
+    },
+    {
+      "from": "V13",
+      "to": "V14",
+      "weight": 3
+    },
+    {
+      "from": "V13",
+      "to": "V14",
+      "weight": 10
+    },
+    {
+      "from": "V14",
+      "to": "V10",
+      "weight": 3
+    }
+  ]
+}
