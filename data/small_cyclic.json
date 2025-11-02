@@ -1,0 +1,81 @@
+{
+  "description": "Small cyclic graph, 7 vertices, 1-2 cycles",
+  "numVertices": 7,
+  "numEdges": 13,
+  "vertices": [
+    "V0",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "edges": [
+    {
+      "from": "V0",
+      "to": "V1",
+      "weight": 10
+    },
+    {
+      "from": "V0",
+      "to": "V6",
+      "weight": 10
+    },
+    {
+      "from": "V1",
+      "to": "V2",
+      "weight": 6
+    },
+    {
+      "from": "V2",
+      "to": "V3",
+      "weight": 10
+    },
+    {
+      "from": "V2",
+      "to": "V1",
+      "weight": 10
+    },
+    {
+      "from": "V3",
+      "to": "V4",
+      "weight": 1
+    },
+    {
+      "from": "V4",
+      "to": "V5",
+      "weight": 2
+    },
+    {
+      "from": "V4",
+      "to": "V0",
+      "weight": 3
+    },
+    {
+      "from": "V5",
+      "to": "V6",
+      "weight": 4
+    },
+    {
+      "from": "V5",
+      "to": "V1",
+      "weight": 8
+    },
+    {
+      "from": "V5",
+      "to": "V2",
+      "weight": 5
+    },
+    {
+      "from": "V6",
+      "to": "V0",
+      "weight": 10
+    },
+    {
+      "from": "V6",
+      "to": "V1",
+      "weight": 10
+    }
+  ]
+}
